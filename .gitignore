@@ -1,0 +1,46 @@
+# Dependencies
+node_modules/
+
+# Environment files and secrets
+.env
+.env.*
+*.env
+*.env.*
+!server/.env.example
+
+# Build output
+dist/
+build/
+coverage/
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+
+# Private project documents and notes
+docs/
+*.md
+*.doc
+*.docx
+*.pdf
+*.txt
+
+# Database backups and exports
+backups/
+backup/
+*.bson
+*.archive
+*.dump
+*.zip
+
+# Local configuration
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak

@@ -1,0 +1,12 @@
+const express = require('express');
+const rateLimit = require('../middlewares/rateLimit');
+const { protect } = require('../middlewares/authMiddleware');
+const { listConversations, openConversation, listMessages, sendMessage } = require('../controllers/conversationController');
+const router = express.Router();
+const messageLimit = rateLimit({ windowMs: 60 * 1000, max: 30, name: 'conversation-message' });
+router.use(protect);
+router.get('/', listConversations);
+router.post('/', openConversation);
+router.get('/:id/messages', listMessages);
+router.post('/:id/messages', messageLimit, sendMessage);
+module.exports = router;

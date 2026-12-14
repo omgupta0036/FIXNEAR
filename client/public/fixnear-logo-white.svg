@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 390 104" role="img" aria-labelledby="title">
+  <title id="title">FixNEAR — The Right Help. Right Nearby. Right Now.</title>
+  <rect width="390" height="104" rx="12" fill="#fff"/>
+  <path fill="#269B16" d="M18 17h46L54 30H32v9h21L43 52H32v20H18z"/>
+  <text x="75" y="65" fill="#269B16" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="700" letter-spacing="-2">ix</text>
+  <text x="121" y="65" fill="#0754A5" font-family="Arial, Helvetica, sans-serif" font-size="49" font-weight="800" letter-spacing="-1.4">NEAR</text>
+  <text x="20" y="94" fill="#303030" font-family="Arial, Helvetica, sans-serif" font-size="15" font-weight="500" letter-spacing=".1">The Right Help. Right Nearby. Right Now.</text>
+</svg>

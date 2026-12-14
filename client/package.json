@@ -1,0 +1,46 @@
+{
+  "name": "client",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "lint": "oxlint",
+    "test:auth-routing": "node --test src/utils/authRouting.test.js",
+    "test:dashboard-layouts": "node --test src/utils/dashboardLayouts.test.js",
+    "test:service-discovery": "node --test src/utils/serviceDiscovery.test.js",
+    "test:service-search": "node --test src/utils/serviceSearch.test.js",
+    "test:saved-messaging": "node --test src/utils/savedMessaging.test.js",
+    "test:branding": "node --test src/utils/brandAssets.test.js",
+    "test:booking-actions": "node --test src/utils/bookingActions.test.js",
+    "test:payments": "node --test src/components/BookingPaymentPanel.test.js",
+    "test:pricing": "node --test src/components/BookingPricePanel.test.js",
+    "test:earnings": "node --test src/components/ProviderEarnings.test.js",
+    "test:tracking": "node --test src/utils/locationSharing.test.js",
+    "test:customer-tracking": "node --test src/utils/customerTracking.test.js src/utils/liveRoute.test.js src/utils/trackingMapLifecycle.test.js src/utils/trackingMapVisibility.test.js src/utils/trackingJourney.test.js src/utils/trackingMotion.test.js src/utils/routeProgress.test.js",
+    "test:api-retry": "node --test src/utils/transientApiRetry.test.js",
+    "test:customer-dashboard": "node --test src/utils/customerDashboard.test.js",
+    "test:provider-jobs": "node --test src/utils/providerJobs.test.js",
+    "test:support": "node --test src/components/SupportCenter.test.js",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "axios": "^1.20.0",
+    "leaflet": "^1.9.4",
+    "lucide-react": "^1.47.0",
+    "react": "^19.2.8",
+    "react-dom": "^19.2.8",
+    "react-router-dom": "^7.18.4",
+    "socket.io-client": "^4.8.3",
+    "tailwindcss": "^4.3.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "@types/react-dom": "^19.2.7",
+    "@vitejs/plugin-react": "^6.1.1",
+    "oxlint": "^1.81.0",
+    "vite": "^8.3.0"
+  }
+}
